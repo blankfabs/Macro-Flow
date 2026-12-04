@@ -9,13 +9,13 @@ EASTERN = ZoneInfo("America/New_York")
 # ============================================================
 # TRADING PARAMETERS
 # ============================================================
-SYMBOL = "EURUSD"
-TAKE_PROFIT_POINTS = 250  # 0 = no TP. In points (10 points = 1 pip on EURUSD). Keep above BREAKEVEN_TRIGGER_POINTS
+SYMBOL = "XAUUSD"
+TAKE_PROFIT_POINTS = 2500  # 0 = no TP. In points (10 points = 1 pip on EURUSD). Keep above BREAKEVEN_TRIGGER_POINTS
 LOT_SIZE = 0.02
-NUM_ORDERS_PER_SIDE = 10
+NUM_ORDERS_PER_SIDE = 7
 EXIT_SECONDS_AFTER_RELEASE = 60   # close ALL positions exactly this many seconds after release, no exceptions
-STOP_DISTANCE_POINTS = 50
-INITIAL_SL_POINTS = 50
+STOP_DISTANCE_POINTS = 200
+INITIAL_SL_POINTS = 200
 BREAKEVEN_TRIGGER_POINTS = 100
 BREAKEVEN_LOCK_POINTS = 30
 DASHBOARD_API_PORT = 8787
